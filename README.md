@@ -2,7 +2,6 @@
   <img src="nokto-logo.svg" alt="NOKTO" width="300" />
 </div>
 
-# NOKTO
 
 **BUILD THE SYSTEM. VERIFY THE RESULT.**
 
