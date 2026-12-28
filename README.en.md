@@ -1,58 +1,52 @@
-<a href="https://nokto.no/en/arbeid/"><img src="portfolio.jpg" alt="I built this. Screenshots of online stores, portals and apps by Edin Nokto, systems architect and AI engineer" width="100%" /></a>
+<a href="https://nokto.no/en/arbeid/"><img src="portfolio.jpg" alt="I built this. Software, integrations and AI systems. Edin Nokto, Founder | Systems Architect &amp; AI Engineer" width="100%" /></a>
 
-**I build software, integrations and AI agents for businesses.** You talk directly to the person who writes the code.
+I build software, integrate systems and automate business processes.
 
-**[Tell me what you need →](https://nokto.no/en/kontakt/?fra=github-en-topp)**&nbsp;&nbsp; Reply within one business day. Fixed price before work starts.&nbsp;&nbsp; [Norsk](README.md)
+I take responsibility for the entire delivery, from systems architecture and development to testing and operations.
 
-## Live with clients
+## Client projects
 
-| The problem | What I built |
-|---|---|
-| **[Eltempo](https://eltempo.no/)**, online store<br>Stock from two suppliers had to match the store. | Shopify with stock sync. Stock updates automatically every day. |
-| **[Eltempo B2B](https://b2b.eltempo.no/)**, ordering portal<br>Dealers, businesses and employees needed to order at different prices. | Portal with pricing per customer type. Cost prices never reach the browser, and the same order cannot be sent twice. |
-| **[EYEY](https://eyey.no/)**, online store<br>A premium phone number must never be sold twice. | Reservation with Vipps and double-sale protection. A sold number leaves the catalogue at once. |
+**[Eltempo](https://eltempo.no/)**<br>
+E-commerce platform with automated inventory synchronization across two suppliers.
 
-Also delivered: [Sykkelbryggeriet](https://www.sykkelbryggeriet.no/) and [Brygga Restaurant & Bar](https://risorbrygga.no/). [See all client projects](https://nokto.no/en/arbeid/)
+**[Eltempo B2B](https://b2b.eltempo.no/)**<br>
+Ordering portal with authenticated access, customer-specific pricing and direct order processing.
 
-## Code you can check
+**[EYEY](https://eyey.no/)**<br>
+E-commerce platform for premium phone numbers with Vipps payments, automated reconciliation and double-sale prevention.
 
-Open the code. Run the tests yourself.
+**[Sykkelbryggeriet](https://www.sykkelbryggeriet.no/) and [Brygga Restaurant & Bar](https://risorbrygga.no/)**<br>
+Website development and delivery for both businesses.
 
-| Project | Tests passed |
-|---|---|
-| **[Agent Orchestrator](https://github.com/noktohq/nokto-agent-orchestrator)**<br>AI writes, reviews and tests the code. A person decides whether it is used. [Try it (Norwegian)](https://noktohq.github.io/nokto-agent-orchestrator/) | **687**<br>[![CI](https://github.com/noktohq/nokto-agent-orchestrator/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/noktohq/nokto-agent-orchestrator/actions/workflows/ci.yml) |
-| **[AI Output Validator](https://github.com/noktohq/nokto-ai-output-validator)**<br>Stops invalid AI output before it is used. | **106**<br>[![CI](https://github.com/noktohq/nokto-ai-output-validator/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/noktohq/nokto-ai-output-validator/actions/workflows/ci.yml) |
-| **[Shopify Sync Core](https://github.com/noktohq/nokto-shopify-sync-core)**<br>Updates stock and prices in Shopify from other systems. | **62**<br>[![CI](https://github.com/noktohq/nokto-shopify-sync-core/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/noktohq/nokto-shopify-sync-core/actions/workflows/ci.yml) |
-| **[Integration Kit](https://github.com/noktohq/nokto-integration-kit)**<br>Connects AI tools to Shopify's product catalogue. | **50**<br>[![CI](https://github.com/noktohq/nokto-integration-kit/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/noktohq/nokto-integration-kit/actions/workflows/ci.yml) |
-| **[ADK PR Agent](https://github.com/noktohq/nokto-adk-pr-agent)**<br>Turns a request into a task with fixed limits. It can read code but not change it. | **26**<br>[![CI](https://github.com/noktohq/nokto-adk-pr-agent/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/noktohq/nokto-adk-pr-agent/actions/workflows/ci.yml) |
+## Open source
 
-Counts are from 28 December 2026. The badges show the latest run.
+**[NOKTO Agent Orchestrator](https://github.com/noktohq/nokto-agent-orchestrator)**<br>
+Coordinates Claude Code, Codex and Gemini for implementation, testing and independent code review. Changes require human approval before merging.
 
-**You also get to know what has not been tested.** Agent Orchestrator has not yet been run from task to finished proposal with real AI models. That is stated in the [test report (Norwegian)](https://github.com/noktohq/nokto-agent-orchestrator/blob/main/TESTRAPPORT.md).
+**[AI Output Validator](https://github.com/noktohq/nokto-ai-output-validator)**<br>
+Validates structured AI responses before downstream processing.
 
-## My own products
+**[Shopify Sync Core](https://github.com/noktohq/nokto-shopify-sync-core)**<br>
+Synchronizes inventory and prices between Shopify and external systems.
 
-| What you get | See for yourself |
-|---|---|
-| **DEVPROOF**, Windows<br>Reports that show what was built and delivered. Every figure is marked as fact, calculation or estimate. | [Download](https://github.com/noktohq/nokto-devproof-download/releases/latest)<br>[Sample report](https://devproof.no/assets/eksempel-kunderapport.pdf) |
-| **AskBefore**, Android<br>Check a suspicious message, link or QR code before you click. | [Google Play](https://play.google.com/store/apps/details?id=no.nokto.askbefore) |
-| **NOKTO ZERO**, web app<br>Will take over routine accounting for small businesses. In development, not in production. | Not open yet |
+**[Integration Kit](https://github.com/noktohq/nokto-integration-kit)**<br>
+Connects AI tools to Shopify’s product catalog through MCP and OAuth.
 
-## How I work
+**[ADK PR Agent](https://github.com/noktohq/nokto-adk-pr-agent)**<br>
+Inspects codebases, assesses risk and defines scoped development tasks.
 
-1. **You describe the problem.** You get a reply within one business day.
-2. **We agree on the scope.** You get a fixed price before I start.
-3. **I build, test and document.** You receive the agreed code and documentation.
+## Products
 
-### [Tell me what you need →](https://nokto.no/en/kontakt/?fra=github-en-slutt)
+**[DEVPROOF](https://devproof.no/)**<br>
+Documents software development activity and generates delivery reports.
 
-<details>
-<summary>More public projects</summary>
+**[AskBefore](https://play.google.com/store/apps/details?id=no.nokto.askbefore)**<br>
+Analyzes suspicious messages, links and QR codes for signs of fraud.
 
-- [Data Validator](https://github.com/noktohq/nokto-data-validator): checks structured data
-- [Haggle](https://github.com/noktohq/haggle): price negotiation with AI
-- [Spoke](https://github.com/noktohq/spoke): prototype for negotiating subscriptions
+## Contact
 
-</details>
+Need to automate a process or build a system?
 
-[nokto.no](https://nokto.no/en/) · [LinkedIn](https://www.linkedin.com/in/edin-nokto) · [Credly](https://www.credly.com/users/edin-nokto) · [Sponsor my work](https://github.com/sponsors/noktohq)
+[Get in touch](https://nokto.no/en/kontakt/?fra=github-en-profil#kontaktForm)
+
+[nokto.no](https://nokto.no/en/) · [LinkedIn](https://www.linkedin.com/in/edin-nokto) · [Norsk](README.md)
