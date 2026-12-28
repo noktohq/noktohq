@@ -19,7 +19,7 @@ Reply within one business day. Fixed price. [Norsk](README.md)
 **[Sykkelbryggeriet](https://www.sykkelbryggeriet.no/)** Program from one source.<br>
 **[Brygga](https://risorbrygga.no/)** Menu in two languages.
 
-## Open code. 931 passing tests.
+## Open code. 931 tests.
 
 **[Agent Orchestrator](https://github.com/noktohq/nokto-agent-orchestrator)** AI writes. You decide.<br>
 **[AI Output Validator](https://github.com/noktohq/nokto-ai-output-validator)** Stops bad AI answers.<br>

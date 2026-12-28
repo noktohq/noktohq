@@ -19,7 +19,7 @@ Svar innen én virkedag. Fast pris. [English](README.en.md)
 **[Sykkelbryggeriet](https://www.sykkelbryggeriet.no/)** Program fra én kilde.<br>
 **[Brygga](https://risorbrygga.no/)** Meny på to språk.
 
-## Åpen kode. 931 beståtte tester.
+## Åpen kode. 931 tester.
 
 **[Agent Orchestrator](https://github.com/noktohq/nokto-agent-orchestrator)** AI skriver. Du avgjør.<br>
 **[AI Output Validator](https://github.com/noktohq/nokto-ai-output-validator)** Stopper feil AI-svar.<br>
