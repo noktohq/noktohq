@@ -36,7 +36,7 @@ Tallene er fra 28. desember 2026. Merkene viser siste kjøring.
 |---|---|
 | **DEVPROOF**, Windows<br>Rapporter som viser hva som er bygget og levert. Hvert tall er merket som fakta, beregning eller estimat. | [Last ned](https://github.com/noktohq/nokto-devproof-download/releases/latest)<br>[Eksempelrapport](https://devproof.no/assets/eksempel-kunderapport.pdf) |
 | **AskBefore**, Android<br>Sjekk en mistenkelig melding, lenke eller QR-kode før du klikker. | [Google Play](https://play.google.com/store/apps/details?id=no.nokto.askbefore) |
-| **NOKTO ZERO**, nettapp<br>Skal ta rutinearbeidet i regnskapet for små bedrifter. Under utvikling, ikke i produksjon. | [zero.nokto.no](https://zero.nokto.no/) |
+| **NOKTO ZERO**, nettapp<br>Skal ta rutinearbeidet i regnskapet for små bedrifter. Under utvikling, ikke i produksjon. | Ikke åpnet ennå |
 
 ## Slik jobber jeg
 

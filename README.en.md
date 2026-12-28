@@ -36,7 +36,7 @@ Counts are from 28 December 2026. The badges show the latest run.
 |---|---|
 | **DEVPROOF**, Windows<br>Reports that show what was built and delivered. Every figure is marked as fact, calculation or estimate. | [Download](https://github.com/noktohq/nokto-devproof-download/releases/latest)<br>[Sample report](https://devproof.no/assets/eksempel-kunderapport.pdf) |
 | **AskBefore**, Android<br>Check a suspicious message, link or QR code before you click. | [Google Play](https://play.google.com/store/apps/details?id=no.nokto.askbefore) |
-| **NOKTO ZERO**, web app<br>Will take over routine accounting for small businesses. In development, not in production. | [zero.nokto.no](https://zero.nokto.no/) |
+| **NOKTO ZERO**, web app<br>Will take over routine accounting for small businesses. In development, not in production. | Not open yet |
 
 ## How I work
 
