@@ -1,58 +1,39 @@
 <a href="https://nokto.no/arbeid/"><img src="portefolje.jpg" alt="Dette har jeg bygget. Skjermbilder av nettbutikker, portaler og apper laget av Edin Nokto, systemarkitekt og AI-ingeniør" width="100%" /></a>
 
-**Jeg bygger programvare, integrasjoner og AI-agenter for bedrifter.** Du snakker direkte med den som skriver koden.
+**Jeg utvikler programvare, kobler sammen systemer og automatiserer manuelt arbeid for bedrifter.** Jeg har ansvar for hele leveransen, fra systemarkitektur og utvikling til testing og drift.
 
-**[Fortell hva du trenger →](https://nokto.no/kontakt/?fra=github-topp)**&nbsp;&nbsp; Svar innen én virkedag. Fast pris før oppstart.&nbsp;&nbsp; [English](README.en.md)
+## Kundeprosjekter
 
-## I drift hos kunder
-
-| Problemet | Det jeg bygde |
+| Prosjekt | Det jeg bygde |
 |---|---|
-| **[Eltempo](https://eltempo.no/)**, nettbutikk<br>Lageret hos to leverandører måtte stemme i nettbutikken. | Shopify med lagersynk. Lageret oppdateres automatisk hver dag. |
-| **[Eltempo B2B](https://b2b.eltempo.no/)**, bestillingsportal<br>Forhandlere, bedrifter og ansatte skulle bestille til hver sin pris. | Portal med pris per kundetype. Innkjøpsprisen når aldri nettleseren, og samme bestilling kan ikke sendes to ganger. |
-| **[EYEY](https://eyey.no/)**, nettbutikk<br>Et premium telefonnummer må aldri selges to ganger. | Reservasjon med Vipps og vern mot dobbeltsalg. Et solgt nummer forsvinner fra katalogen med en gang. |
+| **[Eltempo](https://eltempo.no/)** | Nettbutikk med automatisk synkronisering av lagerstatus fra to leverandører. |
+| **[Eltempo B2B](https://b2b.eltempo.no/)** | Bestillingsportal med innlogging, kundespesifikke priser og direkte ordrebehandling. |
+| **[EYEY](https://eyey.no/)** | Nettbutikk for telefonnumre med Vipps, automatisk betalingsavstemming og beskyttelse mot dobbeltsalg. |
+| **[Sykkelbryggeriet](https://www.sykkelbryggeriet.no/)** og **[Brygga Restaurant & Bar](https://risorbrygga.no/)** | Utvikling og levering av virksomhetenes nettsteder. |
 
-Også levert: [Sykkelbryggeriet](https://www.sykkelbryggeriet.no/) og [Brygga Restaurant & Bar](https://risorbrygga.no/). [Se alle kundeprosjektene](https://nokto.no/arbeid/)
-
-## Kode du kan kontrollere
-
-Åpne koden. Kjør testene selv.
+## Åpen kildekode
 
 | Prosjekt | Tester bestått |
 |---|---|
-| **[Agent Orchestrator](https://github.com/noktohq/nokto-agent-orchestrator)**<br>AI skriver, kontrollerer og tester koden. Et menneske avgjør om den tas i bruk. [Prøv det](https://noktohq.github.io/nokto-agent-orchestrator/) | **687**<br>[![CI](https://github.com/noktohq/nokto-agent-orchestrator/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/noktohq/nokto-agent-orchestrator/actions/workflows/ci.yml) |
-| **[AI Output Validator](https://github.com/noktohq/nokto-ai-output-validator)**<br>Stopper ugyldige AI-svar før de brukes. | **106**<br>[![CI](https://github.com/noktohq/nokto-ai-output-validator/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/noktohq/nokto-ai-output-validator/actions/workflows/ci.yml) |
-| **[Shopify Sync Core](https://github.com/noktohq/nokto-shopify-sync-core)**<br>Oppdaterer lager og pris i Shopify fra andre systemer. | **62**<br>[![CI](https://github.com/noktohq/nokto-shopify-sync-core/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/noktohq/nokto-shopify-sync-core/actions/workflows/ci.yml) |
-| **[Integration Kit](https://github.com/noktohq/nokto-integration-kit)**<br>Kobler AI-verktøy til Shopifys produktkatalog. | **50**<br>[![CI](https://github.com/noktohq/nokto-integration-kit/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/noktohq/nokto-integration-kit/actions/workflows/ci.yml) |
-| **[ADK PR Agent](https://github.com/noktohq/nokto-adk-pr-agent)**<br>Gjør et ønske om til en oppgave med faste grenser. Kan lese kode, men ikke endre den. | **26**<br>[![CI](https://github.com/noktohq/nokto-adk-pr-agent/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/noktohq/nokto-adk-pr-agent/actions/workflows/ci.yml) |
+| **[NOKTO Agent Orchestrator](https://github.com/noktohq/nokto-agent-orchestrator)**<br>Koordinerer Claude Code, Codex og Gemini for programmering, testing og uavhengig kodegjennomgang. Menneskelig godkjenning før sammenslåing. | **687** |
+| **[AI Output Validator](https://github.com/noktohq/nokto-ai-output-validator)**<br>Validerer strukturerte AI-svar før de brukes i andre systemer. | **106** |
+| **[Shopify Sync Core](https://github.com/noktohq/nokto-shopify-sync-core)**<br>Synkroniserer priser og lagerbeholdning mellom Shopify og eksterne systemer. | **62** |
+| **[Integration Kit](https://github.com/noktohq/nokto-integration-kit)**<br>Kobler AI-verktøy til Shopifys produktkatalog gjennom MCP og OAuth. | **50** |
+| **[ADK PR Agent](https://github.com/noktohq/nokto-adk-pr-agent)**<br>Analyserer kodebaser, vurderer risiko og definerer avgrensede utviklingsoppgaver. | **26** |
 
-Tallene er fra 28. desember 2026. Merkene viser siste kjøring.
-
-**Du får også vite hva som ikke er testet.** Agent Orchestrator er ikke kjørt fra oppgave til ferdig forslag med ekte AI-modeller ennå. Det står i [testrapporten](https://github.com/noktohq/nokto-agent-orchestrator/blob/main/TESTRAPPORT.md).
+Tallene er fra 28. desember 2026.
 
 ## Egne produkter
 
 | Hva du får | Se selv |
 |---|---|
-| **DEVPROOF**, Windows<br>Rapporter som viser hva som er bygget og levert. Hvert tall er merket som fakta, beregning eller estimat. | [Last ned](https://github.com/noktohq/nokto-devproof-download/releases/latest)<br>[Eksempelrapport](https://devproof.no/assets/eksempel-kunderapport.pdf) |
-| **AskBefore**, Android<br>Sjekk en mistenkelig melding, lenke eller QR-kode før du klikker. | [Google Play](https://play.google.com/store/apps/details?id=no.nokto.askbefore) |
-| **NOKTO ZERO**, nettapp<br>Skal ta rutinearbeidet i regnskapet for små bedrifter. Under utvikling, ikke i produksjon. | Ikke åpnet ennå |
+| **DEVPROOF**<br>Dokumenterer utviklingsarbeid og genererer rapporter over utført arbeid og leveranser. | [Last ned](https://github.com/noktohq/nokto-devproof-download/releases/latest)<br>[Eksempelrapport](https://devproof.no/assets/eksempel-kunderapport.pdf) |
+| **AskBefore**<br>Analyserer mistenkelige meldinger, lenker og QR-koder for tegn på svindel. | [Google Play](https://play.google.com/store/apps/details?id=no.nokto.askbefore) |
 
-## Slik jobber jeg
+## Kontakt
 
-1. **Du beskriver problemet.** Du får svar innen én virkedag.
-2. **Vi avklarer omfanget.** Du får fast pris før jeg starter.
-3. **Jeg bygger, tester og dokumenterer.** Du får avtalt kode og dokumentasjon.
+Har du en oppgave du vil automatisere eller et system du trenger å få bygget?
 
-### [Fortell hva du trenger →](https://nokto.no/kontakt/?fra=github-slutt)
+[Ta kontakt](https://nokto.no/kontakt/?fra=github-profil#kontaktForm)
 
-<details>
-<summary>Flere offentlige prosjekter</summary>
-
-- [Data Validator](https://github.com/noktohq/nokto-data-validator): kontroll av strukturerte data
-- [Haggle](https://github.com/noktohq/haggle): prisforhandling med AI
-- [Spoke](https://github.com/noktohq/spoke): prototype for forhandling om abonnementer
-
-</details>
-
-[nokto.no](https://nokto.no/) · [LinkedIn](https://www.linkedin.com/in/edin-nokto) · [Credly](https://www.credly.com/users/edin-nokto) · [Støtt arbeidet](https://github.com/sponsors/noktohq)
+[nokto.no](https://nokto.no/) · [LinkedIn](https://www.linkedin.com/in/edin-nokto) · [English](README.en.md)
