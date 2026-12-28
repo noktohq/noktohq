@@ -5,8 +5,7 @@
   </picture>
 </a>
 
-**Den dyreste integrasjonen i bedriften din har kanskje fastlønn.**<br>
-1 time × 230 dager × 900 kr = 207 000 kr.
+**Den dyreste integrasjonen i bedriften din har kanskje fastlønn.**
 
 <a href="https://nokto.no/kontakt/?fra=github-topp#kontaktForm"><img src="bilder/knapp.png" alt="Fortell meg hva du vil automatisere" width="320" /></a>
 

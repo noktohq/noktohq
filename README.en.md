@@ -5,8 +5,7 @@
   </picture>
 </a>
 
-**The most expensive integration in your company may be on a salary.**<br>
-1 hour × 230 days × NOK 900 = NOK 207,000.
+**The most expensive integration in your company may be on a salary.**
 
 <a href="https://nokto.no/en/kontakt/?fra=github-en-topp#kontaktForm"><img src="bilder/button.en.png" alt="Tell me what you want to automate" width="320" /></a>
 
