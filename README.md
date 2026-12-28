@@ -1,62 +1,62 @@
-<a href="https://nokto.no/arbeid/"><img src="portefolje.jpg" alt="Dette har jeg bygget. Skjermbilder av nettbutikker, portaler og apper laget av Edin Nokto, systemarkitekt og AI-ingeniør" width="100%" /></a>
+<a href="https://nokto.no/en/arbeid/"><img src="portfolio.jpg" alt="I built this. Screenshots of online stores, portals and apps by Edin Nokto, systems architect and AI engineer" width="100%" /></a>
 
-**Jeg utvikler programvare, kobler sammen systemer og automatiserer manuelt arbeid for bedrifter.** Jeg har ansvar for hele leveransen, fra systemarkitektur og utvikling til testing og drift.
+**I build software, integrate systems and automate business processes.** I take responsibility for the entire delivery, from systems architecture and development to testing and operations.
 
-**[Ta kontakt](https://nokto.no/kontakt/?fra=github-topp)**&nbsp;&nbsp; [English](README.en.md)
+**[Get in touch](https://nokto.no/en/kontakt/?fra=github-en-topp)**&nbsp;&nbsp; [Norsk](README.no.md)
 
-## Kundeprosjekter
+## Client projects
 
-| Problemet | Det jeg bygde |
+| The problem | What I built |
 |---|---|
-| **[Eltempo](https://eltempo.no/)**, nettbutikk<br>Lageret hos to leverandører måtte stemme i nettbutikken. | Nettbutikk med automatisk synkronisering av lagerstatus fra to leverandører. |
-| **[Eltempo B2B](https://b2b.eltempo.no/)**, bestillingsportal<br>Forhandlere, bedrifter og ansatte skulle bestille til hver sin pris. | Bestillingsportal med innlogging, kundespesifikke priser og direkte ordrebehandling. |
-| **[EYEY](https://eyey.no/)**, nettbutikk<br>Et premium telefonnummer må aldri selges to ganger. | Nettbutikk for telefonnumre med Vipps, automatisk betalingsavstemming og beskyttelse mot dobbeltsalg. |
+| **[Eltempo](https://eltempo.no/)**, online store<br>Stock from two suppliers had to match the store. | E-commerce platform with automated inventory synchronization across two suppliers. |
+| **[Eltempo B2B](https://b2b.eltempo.no/)**, ordering portal<br>Dealers, businesses and employees needed to order at different prices. | Ordering portal with authenticated access, customer-specific pricing and direct order processing. |
+| **[EYEY](https://eyey.no/)**, online store<br>A premium phone number must never be sold twice. | E-commerce platform for premium phone numbers with Vipps payments, automated reconciliation and double-sale prevention. |
 
-Også levert: [Sykkelbryggeriet](https://www.sykkelbryggeriet.no/) og [Brygga Restaurant & Bar](https://risorbrygga.no/). Utvikling og levering av virksomhetenes nettsteder. [Se alle kundeprosjektene](https://nokto.no/arbeid/)
+Also delivered: [Sykkelbryggeriet](https://www.sykkelbryggeriet.no/) and [Brygga Restaurant & Bar](https://risorbrygga.no/). Website development and delivery for both businesses. [See all client projects](https://nokto.no/en/arbeid/)
 
-## Åpen kildekode
+## Open source
 
-Åpne koden. Kjør testene selv.
+Open the code. Run the tests yourself.
 
-| Prosjekt | Tester bestått |
+| Project | Tests passed |
 |---|---|
-| **[NOKTO Agent Orchestrator](https://github.com/noktohq/nokto-agent-orchestrator)**<br>Koordinerer Claude Code, Codex og Gemini for programmering, testing og uavhengig kodegjennomgang. Menneskelig godkjenning før sammenslåing. [Prøv det](https://noktohq.github.io/nokto-agent-orchestrator/) | **687**<br>[![CI](https://github.com/noktohq/nokto-agent-orchestrator/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/noktohq/nokto-agent-orchestrator/actions/workflows/ci.yml) |
-| **[AI Output Validator](https://github.com/noktohq/nokto-ai-output-validator)**<br>Validerer strukturerte AI-svar før de brukes i andre systemer. | **106**<br>[![CI](https://github.com/noktohq/nokto-ai-output-validator/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/noktohq/nokto-ai-output-validator/actions/workflows/ci.yml) |
-| **[Shopify Sync Core](https://github.com/noktohq/nokto-shopify-sync-core)**<br>Synkroniserer priser og lagerbeholdning mellom Shopify og eksterne systemer. | **62**<br>[![CI](https://github.com/noktohq/nokto-shopify-sync-core/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/noktohq/nokto-shopify-sync-core/actions/workflows/ci.yml) |
-| **[Integration Kit](https://github.com/noktohq/nokto-integration-kit)**<br>Kobler AI-verktøy til Shopifys produktkatalog gjennom MCP og OAuth. | **50**<br>[![CI](https://github.com/noktohq/nokto-integration-kit/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/noktohq/nokto-integration-kit/actions/workflows/ci.yml) |
-| **[ADK PR Agent](https://github.com/noktohq/nokto-adk-pr-agent)**<br>Analyserer kodebaser, vurderer risiko og definerer avgrensede utviklingsoppgaver. | **26**<br>[![CI](https://github.com/noktohq/nokto-adk-pr-agent/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/noktohq/nokto-adk-pr-agent/actions/workflows/ci.yml) |
+| **[NOKTO Agent Orchestrator](https://github.com/noktohq/nokto-agent-orchestrator)**<br>Coordinates Claude Code, Codex and Gemini for implementation, testing and independent code review. Changes require human approval before merging. [Try it (Norwegian)](https://noktohq.github.io/nokto-agent-orchestrator/) | **687**<br>[![CI](https://github.com/noktohq/nokto-agent-orchestrator/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/noktohq/nokto-agent-orchestrator/actions/workflows/ci.yml) |
+| **[AI Output Validator](https://github.com/noktohq/nokto-ai-output-validator)**<br>Validates structured AI responses before downstream processing. | **106**<br>[![CI](https://github.com/noktohq/nokto-ai-output-validator/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/noktohq/nokto-ai-output-validator/actions/workflows/ci.yml) |
+| **[Shopify Sync Core](https://github.com/noktohq/nokto-shopify-sync-core)**<br>Synchronizes inventory and prices between Shopify and external systems. | **62**<br>[![CI](https://github.com/noktohq/nokto-shopify-sync-core/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/noktohq/nokto-shopify-sync-core/actions/workflows/ci.yml) |
+| **[Integration Kit](https://github.com/noktohq/nokto-integration-kit)**<br>Connects AI tools to Shopify’s product catalog through MCP and OAuth. | **50**<br>[![CI](https://github.com/noktohq/nokto-integration-kit/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/noktohq/nokto-integration-kit/actions/workflows/ci.yml) |
+| **[ADK PR Agent](https://github.com/noktohq/nokto-adk-pr-agent)**<br>Inspects codebases, assesses risk and defines scoped development tasks. | **26**<br>[![CI](https://github.com/noktohq/nokto-adk-pr-agent/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/noktohq/nokto-adk-pr-agent/actions/workflows/ci.yml) |
 
-Tallene er fra 28. desember 2026. Merkene viser siste kjøring.
+Counts are from 28 December 2026. The badges show the latest run.
 
-**Du får også vite hva som ikke er testet.** Agent Orchestrator er ikke kjørt fra oppgave til ferdig forslag med ekte AI-modeller ennå. Det står i [testrapporten](https://github.com/noktohq/nokto-agent-orchestrator/blob/main/TESTRAPPORT.md).
+**You also get to know what has not been tested.** Agent Orchestrator has not yet been run from task to finished proposal with real AI models. That is stated in the [test report (Norwegian)](https://github.com/noktohq/nokto-agent-orchestrator/blob/main/TESTRAPPORT.md).
 
-## Egne produkter
+## Products
 
-| Hva du får | Se selv |
+| What you get | See for yourself |
 |---|---|
-| **DEVPROOF**, Windows<br>Dokumenterer utviklingsarbeid og genererer rapporter over utført arbeid og leveranser. | [Last ned](https://github.com/noktohq/nokto-devproof-download/releases/latest)<br>[Eksempelrapport](https://devproof.no/assets/eksempel-kunderapport.pdf) |
-| **AskBefore**, Android<br>Analyserer mistenkelige meldinger, lenker og QR-koder for tegn på svindel. | [Google Play](https://play.google.com/store/apps/details?id=no.nokto.askbefore) |
-| **NOKTO ZERO**, nettapp<br>Skal ta rutinearbeidet i regnskapet for små bedrifter. Under utvikling, ikke i produksjon. | Ikke åpnet ennå |
+| **DEVPROOF**, Windows<br>Documents software development activity and generates delivery reports. | [Download](https://github.com/noktohq/nokto-devproof-download/releases/latest)<br>[Sample report](https://devproof.no/assets/eksempel-kunderapport.pdf) |
+| **AskBefore**, Android<br>Analyzes suspicious messages, links and QR codes for signs of fraud. | [Google Play](https://play.google.com/store/apps/details?id=no.nokto.askbefore) |
+| **NOKTO ZERO**, web app<br>Will take over routine accounting for small businesses. In development, not in production. | Not open yet |
 
-## Slik jobber jeg
+## How I work
 
-1. **Du beskriver problemet.** Du får svar innen én virkedag.
-2. **Vi avklarer omfanget.** Du får fast pris før jeg starter.
-3. **Jeg bygger, tester og dokumenterer.** Du får avtalt kode og dokumentasjon.
+1. **You describe the problem.** You get a reply within one business day.
+2. **We agree on the scope.** You get a fixed price before I start.
+3. **I build, test and document.** You receive the agreed code and documentation.
 
-## Kontakt
+## Contact
 
-Har du en oppgave du vil automatisere eller et system du trenger å få bygget?
+Need to automate a process or build a system?
 
-### [Ta kontakt](https://nokto.no/kontakt/?fra=github-slutt)
+### [Get in touch](https://nokto.no/en/kontakt/?fra=github-en-slutt)
 
 <details>
-<summary>Flere offentlige prosjekter</summary>
+<summary>More public projects</summary>
 
-- [Data Validator](https://github.com/noktohq/nokto-data-validator): kontroll av strukturerte data
-- [Haggle](https://github.com/noktohq/haggle): prisforhandling med AI
-- [Spoke](https://github.com/noktohq/spoke): prototype for forhandling om abonnementer
+- [Data Validator](https://github.com/noktohq/nokto-data-validator): checks structured data
+- [Haggle](https://github.com/noktohq/haggle): price negotiation with AI
+- [Spoke](https://github.com/noktohq/spoke): prototype for negotiating subscriptions
 
 </details>
 
-[nokto.no](https://nokto.no/) · [LinkedIn](https://www.linkedin.com/in/edin-nokto) · [Credly](https://www.credly.com/users/edin-nokto) · [Støtt arbeidet](https://github.com/sponsors/noktohq)
+[nokto.no](https://nokto.no/en/) · [LinkedIn](https://www.linkedin.com/in/edin-nokto) · [Credly](https://www.credly.com/users/edin-nokto) · [Sponsor my work](https://github.com/sponsors/noktohq)
