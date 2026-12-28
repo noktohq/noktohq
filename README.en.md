@@ -1,4 +1,4 @@
-<a href="https://nokto.no/en/kontakt/?fra=github-en-bilde"><img src="portfolio.svg" alt="Don't take my word for it. Click. Technical portfolio, Edin Nokto, systems architect and AI engineer" width="100%" /></a>
+<a href="https://nokto.no/en/arbeid/"><img src="portfolio.svg" alt="Don't take my word for it. Click. Technical portfolio, Edin Nokto, systems architect and AI engineer" width="100%" /></a>
 
 **I build software, integrations and AI agents for businesses.** You talk directly to the person who writes the code.
 
