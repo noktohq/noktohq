@@ -6,11 +6,11 @@
 
 ## Live with clients
 
-| | The problem | What I built |
-|---|---|---|
-| **[Eltempo](https://eltempo.no/)**<br>Online store | Stock from two suppliers had to match the store. | Shopify with stock sync. Stock updates automatically every day. |
-| **[Eltempo B2B](https://b2b.eltempo.no/)**<br>Ordering portal | Dealers, businesses and employees needed to order at different prices. | Portal with pricing per customer type. Cost prices never reach the browser, and the same order cannot be sent twice. |
-| **[EYEY](https://eyey.no/)**<br>Online store | A premium phone number must never be sold twice. | Reservation with Vipps and double-sale protection. A sold number leaves the catalogue at once. |
+| The problem | What I built |
+|---|---|
+| **[Eltempo](https://eltempo.no/)**, online store<br>Stock from two suppliers had to match the store. | Shopify with stock sync. Stock updates automatically every day. |
+| **[Eltempo B2B](https://b2b.eltempo.no/)**, ordering portal<br>Dealers, businesses and employees needed to order at different prices. | Portal with pricing per customer type. Cost prices never reach the browser, and the same order cannot be sent twice. |
+| **[EYEY](https://eyey.no/)**, online store<br>A premium phone number must never be sold twice. | Reservation with Vipps and double-sale protection. A sold number leaves the catalogue at once. |
 
 Also delivered: [Sykkelbryggeriet](https://www.sykkelbryggeriet.no/) and [Brygga Restaurant & Bar](https://risorbrygga.no/). [See all client projects](https://nokto.no/en/arbeid/)
 
@@ -18,13 +18,13 @@ Also delivered: [Sykkelbryggeriet](https://www.sykkelbryggeriet.no/) and [Brygga
 
 Open the code. Run the tests yourself.
 
-| Project | What it does | Tests passed | Now |
-|---|---|---:|---|
-| **[Agent Orchestrator](https://github.com/noktohq/nokto-agent-orchestrator)** | AI writes, reviews and tests the code. A person decides whether it is used. [Try it (Norwegian)](https://noktohq.github.io/nokto-agent-orchestrator/) | 687 | [![CI](https://github.com/noktohq/nokto-agent-orchestrator/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/noktohq/nokto-agent-orchestrator/actions/workflows/ci.yml) |
-| **[AI Output Validator](https://github.com/noktohq/nokto-ai-output-validator)** | Stops invalid AI output before it is used. | 106 | [![CI](https://github.com/noktohq/nokto-ai-output-validator/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/noktohq/nokto-ai-output-validator/actions/workflows/ci.yml) |
-| **[Shopify Sync Core](https://github.com/noktohq/nokto-shopify-sync-core)** | Updates stock and prices in Shopify from other systems. | 62 | [![CI](https://github.com/noktohq/nokto-shopify-sync-core/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/noktohq/nokto-shopify-sync-core/actions/workflows/ci.yml) |
-| **[Integration Kit](https://github.com/noktohq/nokto-integration-kit)** | Connects AI tools to Shopify's product catalogue. | 50 | [![CI](https://github.com/noktohq/nokto-integration-kit/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/noktohq/nokto-integration-kit/actions/workflows/ci.yml) |
-| **[ADK PR Agent](https://github.com/noktohq/nokto-adk-pr-agent)** | Turns a request into a task with fixed limits. It can read code but not change it. | 26 | [![CI](https://github.com/noktohq/nokto-adk-pr-agent/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/noktohq/nokto-adk-pr-agent/actions/workflows/ci.yml) |
+| Project | Tests passed |
+|---|---|
+| **[Agent Orchestrator](https://github.com/noktohq/nokto-agent-orchestrator)**<br>AI writes, reviews and tests the code. A person decides whether it is used. [Try it (Norwegian)](https://noktohq.github.io/nokto-agent-orchestrator/) | **687**<br>[![CI](https://github.com/noktohq/nokto-agent-orchestrator/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/noktohq/nokto-agent-orchestrator/actions/workflows/ci.yml) |
+| **[AI Output Validator](https://github.com/noktohq/nokto-ai-output-validator)**<br>Stops invalid AI output before it is used. | **106**<br>[![CI](https://github.com/noktohq/nokto-ai-output-validator/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/noktohq/nokto-ai-output-validator/actions/workflows/ci.yml) |
+| **[Shopify Sync Core](https://github.com/noktohq/nokto-shopify-sync-core)**<br>Updates stock and prices in Shopify from other systems. | **62**<br>[![CI](https://github.com/noktohq/nokto-shopify-sync-core/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/noktohq/nokto-shopify-sync-core/actions/workflows/ci.yml) |
+| **[Integration Kit](https://github.com/noktohq/nokto-integration-kit)**<br>Connects AI tools to Shopify's product catalogue. | **50**<br>[![CI](https://github.com/noktohq/nokto-integration-kit/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/noktohq/nokto-integration-kit/actions/workflows/ci.yml) |
+| **[ADK PR Agent](https://github.com/noktohq/nokto-adk-pr-agent)**<br>Turns a request into a task with fixed limits. It can read code but not change it. | **26**<br>[![CI](https://github.com/noktohq/nokto-adk-pr-agent/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/noktohq/nokto-adk-pr-agent/actions/workflows/ci.yml) |
 
 Counts are from 28 December 2026. The badges show the latest run.
 
@@ -32,11 +32,11 @@ Counts are from 28 December 2026. The badges show the latest run.
 
 ## My own products
 
-| | What you get | See for yourself |
-|---|---|---|
-| **DEVPROOF**<br>Windows | Reports that show what was built and delivered. Every figure is marked as fact, calculation or estimate. | [Download](https://github.com/noktohq/nokto-devproof-download/releases/latest) · [Sample report](https://devproof.no/assets/eksempel-kunderapport.pdf) |
-| **AskBefore**<br>Android | Check a suspicious message, link or QR code before you click. | [Google Play](https://play.google.com/store/apps/details?id=no.nokto.askbefore) |
-| **NOKTO ZERO**<br>Web app | Will take over routine accounting for small businesses. In development, not in production. | [zero.nokto.no](https://zero.nokto.no/) |
+| What you get | See for yourself |
+|---|---|
+| **DEVPROOF**, Windows<br>Reports that show what was built and delivered. Every figure is marked as fact, calculation or estimate. | [Download](https://github.com/noktohq/nokto-devproof-download/releases/latest)<br>[Sample report](https://devproof.no/assets/eksempel-kunderapport.pdf) |
+| **AskBefore**, Android<br>Check a suspicious message, link or QR code before you click. | [Google Play](https://play.google.com/store/apps/details?id=no.nokto.askbefore) |
+| **NOKTO ZERO**, web app<br>Will take over routine accounting for small businesses. In development, not in production. | [zero.nokto.no](https://zero.nokto.no/) |
 
 ## How I work
 
