@@ -9,6 +9,8 @@
 
 **The most expensive integration in your company may be on a salary.** A person copying data between two systems you already pay for. I build the missing connection, or the whole system when that is what you need.
 
+**What I build:** custom software, API integrations, AI agents, B2B platforms and e-commerce. From systems architecture and full-stack development to operations.
+
 One hour of copying a day costs **NOK 207,000 a year**.<br><sub>Example calculation: 230 working days at NOK 900 per hour.</sub>
 
 <a href="https://nokto.no/en/kontakt/?fra=github-en-topp#kontaktForm"><img src="bilder/button.en.png" alt="Tell me what you want to automate" width="320" /></a>
@@ -51,7 +53,7 @@ Reply within one business day. Fixed price before I start. You talk directly to 
 
 **The solution.** An online store with Vipps payments. The number is reserved before payment, and payments are reconciled automatically.
 
-**The result.** A sold number leaves the catalog immediately. More than 1,300 automated checks run on every new version.
+**The result.** Sold numbers are removed from the catalog automatically. More than 1,300 automated checks run on every new version.
 
 <br clear="all" />
 

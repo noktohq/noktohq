@@ -9,6 +9,8 @@
 
 **Den dyreste integrasjonen i bedriften din har kanskje fastlønn.** Et menneske som kopierer data mellom to systemer dere allerede betaler for. Jeg bygger koblingen som mangler, eller hele systemet når det er det som trengs.
 
+**Dette bygger jeg:** skreddersydd programvare, API-integrasjoner, AI-agenter, B2B-plattformer og netthandel. Fra systemarkitektur og fullstack-utvikling til drift.
+
 Én time kopiering om dagen koster **207 000 kr i året**.<br><sub>Regneeksempel: 230 arbeidsdager og 900 kr per time.</sub>
 
 <a href="https://nokto.no/kontakt/?fra=github-topp#kontaktForm"><img src="bilder/knapp.png" alt="Fortell meg hva du vil automatisere" width="320" /></a>
@@ -51,7 +53,7 @@ Svar innen én virkedag. Fast pris før oppstart. Du snakker direkte med den som
 
 **Løsningen.** Nettbutikk med Vipps. Nummeret reserveres før betaling, og betalingene avstemmes automatisk.
 
-**Resultatet.** Et solgt nummer forsvinner fra katalogen med en gang. Over 1 300 automatiske kontroller kjøres på hver ny versjon.
+**Resultatet.** Solgte numre fjernes automatisk fra katalogen. Over 1 300 automatiske kontroller kjøres på hver ny versjon.
 
 <br clear="all" />
 
