@@ -1,4 +1,4 @@
-<a href="https://nokto.no/arbeid/"><img src="portefolje.svg" alt="Ikke ta mitt ord for det. Klikk. Teknisk portefølje, Edin Nokto, systemarkitekt og AI-ingeniør" width="100%" /></a>
+<a href="https://nokto.no/arbeid/"><img src="portefolje.jpg" alt="Dette har jeg bygget. Skjermbilder av nettbutikker, portaler og apper laget av Edin Nokto, systemarkitekt og AI-ingeniør" width="100%" /></a>
 
 **Jeg bygger programvare, integrasjoner og AI-agenter for bedrifter.** Du snakker direkte med den som skriver koden.
 
